@@ -1,0 +1,10 @@
+import random
+caracteres_possiveis = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+comprimento = int(input('digite o número de caractéres que sua sena deve ter'))
+senha_final = ''
+
+
+for i in range(comprimento):
+        senha_final += random.choice(caracteres_possiveis)
+        print(senha_final)
